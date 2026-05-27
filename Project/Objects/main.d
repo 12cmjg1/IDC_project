@@ -9,4 +9,5 @@
   ..\FWLIB\inc\stm32f4xx_syscfg.h ..\FWLIB\inc\stm32f4xx_tim.h \
   ..\FWLIB\inc\stm32f4xx_usart.h ..\FWLIB\inc\misc.h \
   ..\HARDWARE\REMOTE\remote.h ..\HARDWARE\ACTUATOR\actuator.h \
-  ..\HARDWARE\VESC_CAN\vesc_can.h ..\HARDWARE\LINE_FOLLOW\line_follow.h
+  ..\HARDWARE\VESC_CAN\vesc_can.h ..\HARDWARE\LINE_FOLLOW\line_follow.h \
+  ..\HARDWARE\IMU\imu_icm20948.h
